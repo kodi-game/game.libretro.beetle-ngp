@@ -6,7 +6,7 @@ Based on NeoPop, this emulator is sufficient to play most commercially released 
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
